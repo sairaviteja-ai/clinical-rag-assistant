@@ -1,0 +1,7 @@
+Synthetic Clinical Guideline
+
+This file contains fictional content for portfolio demonstration only.
+
+Example guidance:
+Patients should be assessed according to approved clinical protocols,
+and any treatment decision should be reviewed by a qualified healthcare professional.
